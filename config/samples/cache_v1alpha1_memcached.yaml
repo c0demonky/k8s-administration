@@ -1,0 +1,9 @@
+apiVersion: cache.localhost5000/v1alpha1
+kind: Memcached
+metadata:
+  labels:
+    app.kubernetes.io/name: localhost-5000-memcached-operator-bundle-v0-0-1 
+    app.kubernetes.io/managed-by: kustomize
+  name: localhost-5000-memcached-operator-bundle-v0-0-1 
+spec:
+  # TODO(user): Add fields here
