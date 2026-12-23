@@ -79,4 +79,3 @@ type MemcachedList struct {
 func init() {
 	SchemeBuilder.Register(&Memcached{}, &MemcachedList{})
 }
-
