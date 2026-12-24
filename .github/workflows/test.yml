@@ -16,7 +16,10 @@ jobs:
         uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
-
+          
+      - name: Setup Environment
+        run: export MEMCACHED_IMAGE="memcached:1.4.36-alpine"
+        
       - name: Running Tests
         run: |
           go mod tidy
