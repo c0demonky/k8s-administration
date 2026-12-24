@@ -25,6 +25,9 @@ jobs:
 
       - name: Verify kind installation
         run: kind version
+	
+      - name: Setup Environment
+        run: export MEMCACHED_IMAGE="memcached:1.4.36-alpine"
 
       - name: Running Test e2e
         run: |
